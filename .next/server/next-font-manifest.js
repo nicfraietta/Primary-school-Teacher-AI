@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST="{\"pages\":{},\"app\":{\"/Users/nicolasfraietta/Desktop/Teachers Aid/teachai/app/layout\":[\"static/media/e4af272ccee01ff0-s.p.woff2\",\"static/media/1f3fe8c6df3d47c1-s.p.woff2\",\"static/media/636a5ac981f94f8b-s.p.woff2\"]},\"appUsingSizeAdjust\":true,\"pagesUsingSizeAdjust\":false}"
